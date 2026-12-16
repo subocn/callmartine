@@ -1,0 +1,17 @@
+{
+  "mcp": {
+    "servers": {
+      "obscura": {
+        "type": "local",
+        "command": [
+          "/home/ubuntu/.local/bin/obscura",
+          "mcp",
+          "--allow-private-network"
+        ],
+        "environment": {
+          "OBSCURA_WEB_SEARCH": "keenable"
+        }
+      }
+    }
+  }
+}

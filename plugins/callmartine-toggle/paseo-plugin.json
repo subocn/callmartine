@@ -1,0 +1,14 @@
+{
+  "id": "callmartine-toggle",
+  "name": "Callmartine Toggle",
+  "description": "Toggles Callmartine mode from Paseo's composer, sidebar and settings, keeping the Callmartine command-line tools in sync.",
+  "requirements": {
+    "paseo": ">=0.21.3"
+  },
+  "translations": {
+    "zh-CN": {
+      "name": "Callmartine 开关",
+      "description": "在输入框、侧边栏和设置页切换 Callmartine 常驻模式,与 Callmartine 命令行工具保持同一状态。"
+    }
+  }
+}

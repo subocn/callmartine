@@ -1,0 +1,25 @@
+# Common ignores
+.DS_Store
+*.log
+node_modules/
+.env
+.env.local
+/tmp
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Callmartine runtime state (per-machine)
+.opencode/cfg/
+.opencode/cache/
+
+# Generated exports (keep the directory, not the artifacts)
+exports/*
+!exports/.gitkeep
+
+# Paseo plugin installs are versioned from plugins/, not the live install
+.paseo/
