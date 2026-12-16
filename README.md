@@ -84,3 +84,7 @@ paseo plugin enable callmartine-toggle
 ## 运行时数据
 
 以下内容不入库（见 `.gitignore`）：`.opencode/cfg/`、`.opencode/cache/`、`exports/*`、`__pycache__/`、`node_modules/`。
+
+## 许可
+
+MIT 协议，见 [LICENSE](LICENSE)。
