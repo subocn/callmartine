@@ -2,6 +2,7 @@
   "id": "callmartine-toggle",
   "name": "Callmartine Toggle",
   "description": "Toggles Callmartine mode from Paseo's composer, sidebar and settings, keeping the Callmartine command-line tools in sync.",
+  "icon": "assets/icon.png",
   "requirements": {
     "paseo": ">=0.21.3"
   },
